@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Form</title>
+    <style>
+        body{
+            background-color: red;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-style: italic;
+        }
+        h3{
+            color: rgb(144, 127, 255);
+        }
+    </style>
+</head>
+<body>
+  <h1>
+    <span style="background-color: aqua;"><marquee behavior="go around the text" direction="left">WELCOME TO LETS CONNECT FORUM</marquee>  </span>
+  </h1>
+  <h3>Fill in your log in details if interested to know more about us</h3>
+  <form action="">
+     <label for="text">First Name:</label>
+     <input type="text"id="first name"required> 
+     <br><br>
+     <label for="text">Surname:</label>
+     <input type="text"id="surname"required> 
+     <br><br>
+     <label for="title"></label>
+     <label for="gender">Gender :</label>
+     <label for="title">Male</label>
+     <input type="radio"id="Male"value="Male" name="title">
+     <label for="title">Female</label>
+     <input type="radio"id="female"value="female" name="title">
+     <label for="title">Any other</label> 
+     <input type="radio"id="Male"value="Male" name="title"> 
+     <br><br>
+     <label for="Marital status">Marital Status:</label>
+     <select name="marital status" id="">
+        <option value="married">Married</option>
+        <option value="Single">Single</option>
+     </select>
+     <br><br>
+     <label for="dissability">Any dissability</label>
+         <select  id="dissability">
+            <option value="yes">Yes</option>
+            <option value="No">No</option>
+         </select>
+     <br><br>
+     <label for="email">Email:</label> 
+     <input type="email"id="email"placeholder="carlmwenda123@gmail.com"required> 
+     <br><br>
+     <label for="password">password:</label>
+     <input type="password"id="password"min="5"max="7"required> 
+     <br><br>
+      <label for="password">Confirm password:</label>
+     <input type="password"id="password"min="5"max="7"required>
+      <br><br>
+     <label for="D.o.B">D.o.B:</label>
+     <input type="date"id="D.o.B"required> 
+     <br><br>
+     <label for="phone No.">Phone No.</label>
+     <input type="tel"id="Phone No."placeholder="123-456-7890"pattern="[0-9]{3}-[0-9]{3}[0-9]{4}"required> 
+     <br><br>
+     <h4>Pay ksh50 for registration </h4><hr>
+     <label for="payment">Payment</label>
+     <select name="application fee" id="payment">
+        <option value="bank">Bank</option>
+        <option value="M-pesa">M-pesa</option>
+        <option value="Credit card">Credit Card</option>
+     </select required>
+     <h3>How did you know us</h3>
+     <select id="Through">
+        <option value=""> Though Tiktok</option>
+        <option value="">Though Youtube</option>
+        <option value="">Though Google</option>
+        <option value="">Though Twitter</option>
+        <option value="">Though Facebook</option>
+     </select required> <br><br>
+     <label for="comment">why would you like to be part of us</label>
+     <textarea name="comment" id="comment">Your views</textarea>
+     <br><br>
+     <label for="subscribe">Subscribe:</label>
+     <input type="checkbox">
+     <br><br>
+     <input type="Submit">
+     <input type="Reset">
+  </form>  
+</body>
+</html>
